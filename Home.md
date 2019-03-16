@@ -13,6 +13,8 @@
 
 JukeAlert provides an easy-to-use means by which one can record player activity within an 11 block radius.
 
+(wiki copied from https://github.com/DevotedMC/JukeAlert/wiki)
+
 # Tutorial
 
 ## Creating Snitches
